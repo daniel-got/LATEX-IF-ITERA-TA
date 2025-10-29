@@ -1,0 +1,45 @@
+ \renewcommand *\cftchappresnum {\MakeUppercase []{BAB}~} 
+\babel@toc {bahasa}{}\relax 
+\contentsline {chapter}{LEMBAR PENGESAHAN}{iii}{section*.2}%
+\contentsline {chapter}{HALAMAN PERNYATAAN ORISINALITAS}{iv}{section*.3}%
+\contentsline {chapter}{HALAMAN PERSETUJUAN PUBLIKASI}{v}{section*.4}%
+\contentsline {chapter}{KATA PENGANTAR}{vi}{section*.5}%
+\contentsline {chapter}{RINGKASAN}{vii}{section*.6}%
+\contentsline {chapter}{ABSTRAK}{ix}{section*.7}%
+\contentsline {chapter}{ABSTRACT}{x}{section*.8}%
+\contentsline {chapter}{DAFTAR ISI}{xi}{section*.9}%
+\contentsline {chapter}{DAFTAR TABEL}{xi}{section*.11}%
+\contentsline {chapter}{DAFTAR GAMBAR}{xii}{section*.13}%
+\contentsline {chapter}{DAFTAR RUMUS}{xiii}{section*.15}%
+\contentsline {chapter}{DAFTAR KODE}{xiv}{section*.17}%
+\contentsline {chapter}{\numberline {I}PENDAHULUAN}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Latar Belakang}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {II}TINJAUAN PUSTAKA}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Tinjauan Pustaka}{3}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Dasar Teori}{6}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Teori 1}{6}{subsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.1.1}Subsubbab}{7}{subsubsection.2.2.1.1}%
+\contentsline {subsection}{\numberline {2.2.2}Teori 2}{7}{subsection.2.2.2}%
+\contentsline {chapter}{\numberline {III}METODE PENELITIAN}{9}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Alur Penelitian}{9}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Penjabaran Langkah Penelitian}{9}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Langkah 1}{10}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Langkah 2}{10}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Alat dan Bahan Tugas Akhir}{10}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Alat}{10}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Bahan}{10}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}Metode Pengembangan}{11}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Ilustrasi Perhitungan Metode}{11}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Rancangan Pengujian}{11}{section.3.6}%
+\contentsline {chapter}{\numberline {IV}HASIL DAN PEMBAHASAN}{12}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Hasil Penelitian}{12}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Hasil Pengujian}{12}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Analisis Hasil Penelitian}{13}{section.4.3}%
+\contentsline {chapter}{\numberline {V}KESIMPULAN DAN SARAN}{15}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Kesimpulan}{15}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Saran}{15}{section.5.2}%
+\contentsline {chapter}{DAFTAR PUSTAKA}{16}{section*.22}%
+\contentsline {chapter}{LAMPIRAN}{17}{section*.22}%
+\contentsline {section}{\numberline {A}Dataset}{17}{section.Alph0.1}%
+\contentsline {section}{\numberline {B}Hasil Wawancara}{17}{section.Alph0.2}%
+\contentsline {section}{\numberline {C}Rincian Kasus Uji}{17}{section.Alph0.3}%

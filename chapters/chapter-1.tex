@@ -1,0 +1,67 @@
+\newpage
+\chapter{PENDAHULUAN} \label{Bab I}
+
+\section{Latar Belakang} \label{I.Latar Belakang}
+Rekayasa Kebutuhan (\textit{Requirements Engineering} - RE) merupakan fase fundamental dan kritis dalam siklus pengembangan perangkat lunak (\textit{Software Development}). Keberhasilan dalam pengembangan sebuah proyek perangkat lunak sangat bergantung pada pemahaman yang jelas dan spesifikasi kebutuhan yang akurat. Salah satu langkah penting di dalam proses Rekayasa Kebutuhan adalah mengidentifikasi dan mengklasifikasikan kebutuhan pengguna ke dalam dua kategori utama yaitu Kebutuhan Fungsional (FR) dan Kebutuhan Non-Fungsional (NFR). Kebutuhan Fungsional (\textit{Functional Requirements}) mendefinisikan \textit{apa} yang harus dilakukan oleh sistem (fitur dan fungsi spesifik), sementara Kebutuhan Non-Fungsional (\textit{Non-Functional Requirements}) mendefinisikan \textit{bagaimana} sistem melakukannya, termasuk kualitas seperti kinerja, keamanan, usabilitas, dan keandalan. Sangat penting untuk membedakan FR dan NFR sejak awal karena keduanya memengaruhi desain arsitektur, strategi pengujian, perkiraan biaya, dan kesuksesan perangkat lunak. Mengabaikan NFR, misalnya, dapat menyebabkan proyek yang gagal, peningkatan biaya, atau ketidakpuasan pengguna meskipun fungsi utama telah dipenuhi.\par
+
+Dokumen kebutuhan perangkat lunak (\textit{Software Requirements Specification} - SRS) umumnya ditulis dalam bahasa murni. Meskipun fleksibel, penggunaan bahasa alami sering menimbulkan ambiguitas dan membuat proses klasifikasi manual FR dan NFR menjadi memakan waktu dan sangat subjektif. Dalam analisis kebutuhan, pengalaman yang memadai dan keahlian khusus di bidang tersebut diperlukan untuk melakukan klasifikasi ini secara efektif dan konsisten. Kesalahan dalam klasifikasi awal dapat menyebar dan menyebabkan masalah besar pada tahap pengembangan berikutnya. Akibatnya, meningkatkan keakuratan, konsistensi, dan efisiensi prosedur rekayasa yang diperlukan bergantung pada otomatisasi proses klasifikasi FR dan NFR.\par
+
+Seiring perkembangan \textit{Artificial Intelligence} (AI), berbagai pendekatan \textit{Machine Learning} (ML), \textit{Deep Learning} (DL), dan \textit{Natural Language Processing} (NLP) telah digunakan untuk otomatisasi klasifikasi kebutuhan perangkat lunak. Penelitian awal menggunakan algoritma ML klasik seperti Support Vector Machine (SVM), Naive Bayes (NB) dengan representasi fitur tradisional seperti TF-IDF atau Bag-of-Words. Meskipun dengan hasil yang baik, metode ini sering kesulitan menangkap nuansa kontekstual dan semantik yang kompleks dalam teks kebutuhan (\textit{requirements}). Kemudian, model DL seperti \textit{Convolutional Neural Network} (CNN) dan \textit{Recurrent Neural Network} (RNN) beserta variannya (LSTM, Bi-LSTM, GRU) mulai diterapkan, sering dikombinasikan dengan \textit{word embeddings} seperti \textit{Word2Vec} atau \textit{GloVe}, memberikan peningkatan kinerja dalam menangkap dependensi sekuensial dalam teks.\par
+
+Dalam beberapa waktu terakhir, model Transformer, khususnya BERT (\textit{Bidirectional Encoder Representations from Transformers}) dan variannya seperti DistilBERT, telah menunjukkan kinerja \textit{state-of-the-art} dalam berbagai tugas NLP, termasuk klasifikasi teks. BERT sangat efektif dalam klasifikasi kebutuhan karena kemampuan untuk memahami konteks secara bidireksional dan memahami hubungan antar kata. Beberapa studi telah mengaplikasikan BERT dan variannya untuk klasifikasi FR/NFR atau sub-kategori NFR. Studi oleh Yucalar \cite{Yucalar2023} menemukan bahwa model Transformer (BERTurk) mengungguli model ML klasik dan DL lainnya untuk klasifikasi FR/NFR pada dataset Bahasa Turki. Studi lain oleh Kaur \cite{Kaur2023} serta Li \cite{Li2022} bahkan mencoba meningkatkan kinerja BERT dengan mengintegrasikannya dengan arsitektur CNN atau Bi-LSTM. Namun, penelitian ini memiliki keterbatasan: \par
+
+\begin{enumerate}[noitemsep]
+  \item Dominasi Bahasa Inggris: Mayoritas studi menggunakan dataset publik berbahasa Inggris, seperti PROMISE, sehingga efektivitas model pada bahasa lain, termasuk Bahasa Indonesia, masih belum terbukti.
+  \item Kurangnya studi komprehensif: Meskipun banyak model diusulkan, studi yang secara sistematis membandingkan kinerja kelompok model yang berbeda (ML klasik vs. DL vs. Transformer) dalam kegunaan klasifikasi FR/NFR untuk Bahasa Indonesia masih terbatas.
+  \item Ketersediaan dataset: Belum ada dataset publik berbahasa Indonesia yang khusus dirancang dan dilabeli untuk tugas klasifikasi kebutuhan FR/NFR, yang menghambat penelitian dan pengembangan solusi otomatis untuk konteks lokal. Studi oleh Yucalar yang membuat dataset baru untuk Bahasa Turki menunjukkan pentingnya penelitian serupa untuk Bahasa Indonesia.
+\end{enumerate} \par
+
+Berdasarkan uraian yang telah ditulis dan mengingat pesatnya perkembangan industri perangkat lunak di Indonesia, kebutuhan akan alat bantu RE yang efisien dalam bahasa lokal menjadi mendesak. Penulis tertarik untuk melakukan penelitian terhadap analisis komparatif mendalam mengenai kinerja berbagai kelas model (ML Klasik, DL, dan Transformer) untuk klasifikasi otomatis kebutuhan FR dan NFR dalam Bahasa Indonesia, guna mengurangi waktu analisis, meningkatkan konsistensi antar analis, dan membantu memastikan kualitas perangkat lunak yang dikembangkan secara lokal. Oleh karena itu, penelitian ini diusulkan untuk mengisi celah masalah tersebut.\par
+
+\section{Rumusan Masalah} \label{I.Rumusan Masalah}
+\begin{enumerate}[noitemsep]
+  \item Bagaimana kinerja model Machine Learning (ML) klasik (misalnya, SVM) dalam mengklasifikasikan kebutuhan FR dan NFR berbahasa Indonesia?
+  \item Sejauh mana model Deep Learning (DL) (misalnya, Bi-LSTM) dapat memberikan peningkatan kinerja dibandingkan ML klasik untuk tugas yang sama?
+  \item Apakah model Transformer (misalnya, DistilBERT Multilingual) menunjukkan perbedaan kinerja yang signifikan dibandingkan model DL dan ML klasik?
+  \item Model manakah di antara tiga kelompok tersebut (ML klasik, DL, Transformer) yang memberikan kinerja terbaik (presisi, recall, F1-score) untuk klasifikasi otomatis kebutuhan FR dan NFR dalam konteks Bahasa Indonesia?
+\end{enumerate}
+
+\section{Tujuan Penelitian} \label{I.Tujuan}
+Penelitian ini memiliki tujuan-tujuan spesifik sebagai berikut:
+\begin{enumerate}[noitemsep]
+  \item Membangun sebuah dataset teks kebutuhan perangkat lunak (fungsional dan non-fungsional) dalam Bahasa Indonesia yang telah dianotasi (dilabeli) secara manual sebagai ground truth.
+  \item Mengimplementasikan satu model klasifikasi representatif dari kelompok Machine Learning (ML) klasik (Support Vector Machine dengan TF-IDF) sebagai baseline.
+  \item Mengimplementasikan satu model klasifikasi representatif dari kelompok Deep Learning (DL) (Bi-directional Long Short-Term Memory).
+  \item Mengimplementasikan dan melakukan fine-tuning pada satu model klasifikasi representatif dari kelompok Transformer (DistilBERT Multilingual).
+  \item Mengevaluasi kinerja (menggunakan metrik Presisi, Recall, dan F1-score) dari ketiga model tersebut dalam mengklasifikasikan kebutuhan FR dan NFR pada dataset Bahasa Indonesia yang telah dibangun.
+  \item Menganalisis hasil evaluasi kinerja antar model untuk memberikan rekomendasi awal mengenai pendekatan yang paling efektif untuk klasifikasi otomatis kebutuhan FR dan NFR berbahasa Indonesia.
+\end{enumerate}
+
+\section{Batasan Masalah} \label{I.Batasan}
+Penelitian ini memiliki batasan-batasan sebagai berikut:
+\begin{enumerate}[noitemsep]
+  \item Bahasa: Penelitian ini eksklusif berfokus pada teks kebutuhan perangkat lunak dalam Bahasa Indonesia.
+  \item Jenis Klasifikasi: Tugas klasifikasi adalah biner (FR vs. NFR). Penelitian ini tidak mencakup klasifikasi multi-kelas untuk sub-kategori NFR (seperti Keamanan, Kinerja, dll.).
+  \item Sumber Data: Dataset akan dibangun dari dokumen kebutuhan berbahasa Indonesia yang dapat diakses (misalnya, repositori proyek open-source lokal, dokumen SRS dari arsip skripsi/tesis). Ukuran dataset akan disesuaikan (target realistis 300-500 sampel).
+  \item Proses Anotasi: Anotasi akan dilakukan oleh peneliti dan divalidasi oleh satu validator (misal: dosen pembimbing) berdasarkan pedoman anotasi yang akan disusun untuk menjaga konsistensi.
+  \item Rencana Kontingensi Dataset: Jika pengumpulan data riil berbahasa Indonesia terbukti tidak memadai, penelitian akan menggunakan rencana kontingensi berupa penerjemahan dan validasi manual sebagian dataset PROMISE.
+  \item Ekstraksi Kebutuhan: Input model adalah kalimat kebutuhan yang sudah teridentifikasi. Proses otomatis untuk mengekstraksi kalimat kebutuhan dari dokumen mentah (misal: paragraf) tidak termasuk dalam cakupan.
+  \item Pemilihan Model: Penelitian berfokus pada perbandingan tiga model representatif (SVM, Bi-LSTM, DistilBERT Multilingual) untuk menjaga scope penelitian. Model Transformer lain seperti IndoBERT tidak akan diuji.
+  \item Preprocessing: Akan dilakukan preprocessing dasar (misal: case folding, tokenisasi). Analisis perbandingan dampak stemming khusus Bahasa Indonesia (misal: Sastrawi) bukan merupakan fokus utama.
+  \item Metrik Evaluasi: Fokus evaluasi adalah pada Presisi, Recall, dan F1-score. Mengingat potensi dataset yang tidak seimbang (imbalanced), evaluasi akan menggunakan stratified cross-validation serta metrik weighted average F1-score dan F1-score per kelas.
+  \item Interpretabilitas: Analisis mendalam mengenai interpretabilitas model (mengapa model salah) tidak menjadi fokus utama, untuk menjaga agar penelitian tetap terfokus pada perbandingan kinerja.
+  \item Implementasi: Penelitian akan menggunakan library dan framework standar (misal: Scikit-learn, TensorFlow/PyTorch, Hugging Face Transformers).
+\end{enumerate}
+
+% Mengganti \section{Manfaat Penelitian} menjadi \section{Kontribusi Penelitian}
+\section{Kontribusi Penelitian} \label{I.Kontribusi} % Ganti Manfaat menjadi Kontribusi jika lebih sesuai
+Penelitian ini diharapkan memberikan kontribusi signifikan baik bagi komunitas akademik maupun praktisi di bidang Rekayasa Perangkat Lunak (RPL) dan Pemrosesan Bahasa Alami (NLP), khususnya dalam konteks Bahasa Indonesia. Kontribusi utamanya meliputi: \par
+\begin{enumerate}[noitemsep]
+  \item Dataset Kebutuhan Perangkat Lunak Berbahasa Indonesia: Menghasilkan artefak berupa dataset baru yang berisi kumpulan kebutuhan perangkat lunak (FR dan NFR) dalam Bahasa Indonesia yang telah dianotasi (dilabeli). Dataset ini akan menjadi sumber daya berharga yang dapat digunakan oleh peneliti lain untuk melatih dan menguji model klasifikasi kebutuhan atau tugas NLP terkait lainnya dalam Bahasa Indonesia, mengatasi kelangkaan dataset publik untuk domain ini.
+  \item Benchmark Kinerja Model untuk Bahasa Indonesia: Menyediakan analisis komparatif mendalam mengenai kinerja berbagai kelas model (ML klasik, DL, dan Transformer) pada tugas klasifikasi FR/NFR untuk Bahasa Indonesia. Hasil benchmark ini akan menjadi referensi penting bagi peneliti dan praktisi untuk memahami kekuatan dan kelemahan masing-masing pendekatan dalam konteks bahasa dan domain spesifik ini.
+  \item Validasi Empiris Model Transformer: Memberikan bukti empiris mengenai efektivitas model Transformer modern (seperti DistilBERT Multilingual atau IndoBERT) yang di-fine-tuning untuk tugas klasifikasi kebutuhan perangkat lunak berbahasa Indonesia. Ini akan membantu memvalidasi kemampuan generalisasi model pre-trained pada domain yang lebih spesifik dan bahasa target.
+  \item Memberikan rekomendasi spesifik mengenai pemilihan model (antara SVM, Bi-LSTM, dan DistilBERT Multilingual) yang menunjukkan kinerja terbaik (berdasarkan metrik F1-score, presisi, dan recall) pada dataset prototipe bahasa Indonesia yang dibangun dalam studi ini. Rekomendasi ini dapat menjadi titik awal bagi peneliti atau praktisi yang ingin menerapkan klasifikasi otomatis FR/NFR dalam konteks serupa, dengan pemahaman bahwa kinerja dapat bervariasi antar dataset atau domain yang berbeda.
+\end{enumerate}
+
+% Hapus \section{Sistematika Penulisan} dan kontennya
+% Hapus duplikasi section 1.7 - 1.11
